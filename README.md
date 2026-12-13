@@ -4,6 +4,14 @@ Formerly **Marshland Hunt**, from **Vexona Studios**.
 
 Play duck hunting, explore the Missouri squirrel woods, hunt feral hogs on the farm, stalk whitetails at Whitetail Hollow, practice at the clay or archery range, or meet four huntable species in County Roundup. Play solo or with family on the same home network; clay, hog-tower and prairie-dog and bow competitions support two players.
 
+## License and permitted use
+
+**Free-use proprietary game license.** Personal, household, classroom, and church play are permitted, including multiple computers for supported multiplayer modes. Complete, unmodified official packages may be shared without charge with all agreements and notices intact. Paid resale/bundling, rebranding, and redistribution of modified proprietary versions require written permission.
+
+Read the [license notice](LICENSE.md), [EULA](EULA.md), and [third-party notices](THIRD_PARTY_NOTICES.md). Separately licensed components keep their own permissions; earlier grants are preserved as described in the EULA.
+
+For licensing, commercial distribution permission, or support, contact [Vexona Studios](mailto:vexonastudios@gmail.com) at vexonastudios@gmail.com.
+
 ## Download version 1.13.0
 
 - [Windows installer](https://github.com/vexonastudios/huntinggame-releases/releases/download/v1.13.0/MarshlandHunt-Setup.exe)

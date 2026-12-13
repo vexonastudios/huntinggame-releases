@@ -1,0 +1,64 @@
+Critter County Hunting — asset and software notices
+
+Game geometry, fictional characters, icon, dialogue, water shader and synthesized
+effects were created for this project. All 174 dialogue clips were generated through
+ElevenLabs using voice IDs supplied by the user, with eleven_multilingual_v2.
+No voice cloning operation was performed. Generation settings and provenance are
+recorded in assets/voices/manifest.json. These recordings are service output,
+not covered by the Godot Engine license below.
+The replacement squirrel-call effect was generated with ElevenLabs
+eleven_text_to_sound_v2; provenance is in assets/audio/squirrel_call.source.json.
+The four hog snort, grunt and alert effects were generated with ElevenLabs
+eleven_text_to_sound_v2; provenance is in assets/audio/hog_sounds.source.json.
+The instrumental menu theme "Home in Critter County" was generated with
+ElevenLabs Music v2 (music_v2). The original render, exact prompt and generation
+record are in art_source/audio; assets/audio/county_home.ogg is the quiet,
+crossfaded game loop. This recording is service output, not Godot-licensed audio.
+
+LAN discovery and the male/female hunter rigs were adapted from the user's
+existing Paintball Party LAN project. The character bodies, weighted fingers,
+skeletons and locomotion derive from its original Vexona Trailblazer models;
+hunting outfits, faces and first-person arm exports were created for this game.
+Model source and reproduction details are in docs/HUNTER_MODELS.md.
+Those existing project files were read but not changed. The new game uses its own
+protocol and ports and has no runtime dependency on the other games.
+
+The adult golden retriever Blender sculpt, weighted armature and baked coat
+textures are original project assets. Editable source is in art_source/retriever;
+reproduction tools and provenance are documented in assets/models/retriever.
+
+The mallard and white-tailed deer sculpts, feather/antler geometry, weighted skins
+and vertex-painted coats are original project assets. Editable Blender sources
+are in art_source/wildlife; tools/build_wildlife.py reproduces the full and low
+meshes. Wildlife behavior references are documented in docs/WILDLIFE_UPGRADE.md.
+
+System fonts are resolved by Windows/Godot at runtime. No Microsoft font files
+are redistributed in the game.
+
+Godot Engine is distributed under the MIT License:
+
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Godot's third-party notices: https://godotengine.org/license/
+Embedded library notices are also available through Engine.get_license_text()
+and Engine.get_license_info() in Godot. tools/build.ps1 includes this notice in
+the distributable directory.
